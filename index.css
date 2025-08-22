@@ -1,0 +1,25 @@
+h1 {
+  left: 100px;
+  position: relative;
+  display: inline-block; /* чтобы псевдоэлементы были по бокам текста */
+}
+h1::before,
+h1::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: black;
+  border-radius: 50%;
+ 
+}
+
+h1::before {
+  left: -20px; /* слева от текста */
+}
+
+h1::after {
+  right: -20px; /* справа от текста */
+}
+
